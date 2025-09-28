@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology, Automation, and AI in Medication Administration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation Controls -->
+        <div class="nav-controls">
+            <button id="prevBtn" class="nav-btn nav-btn--prev">‹ Previous</button>
+            <span id="slideCounter" class="slide-counter">1 / 13</span>
+            <button id="nextBtn" class="nav-btn nav-btn--next">Next ›</button>
+        </div>
+
+        <!-- Slide 1: Title -->
+        <div class="slide active" id="slide-1">
+            <div class="slide-content title-slide">
+                <h1 class="presentation-title">Technology, Automation, and AI in Medication Administration</h1>
+                <p class="presentation-subtitle">Enhancing Patient Safety and Pharmacy Practice</p>
+                <div class="group-info">
+                    <p>Pharmacy College Presentation</p>
+                    <p>Group Assignment - 15-20 Minutes</p>
+                </div>
+                <div class="title-visual">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1755739219/pplx_project_search_images/2b79f132daaf2a27749566864ea5144948a43af4.png" alt="Smart Infusion Pump" class="title-image">
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Overview -->
+        <div class="slide" id="slide-2">
+            <div class="slide-content">
+                <h2>Overview of Technologies</h2>
+                <div class="overview-grid">
+                    <div class="tech-card">
+                        <div class="tech-icon">🏥</div>
+                        <h3>Smart Infusion Pumps</h3>
+                        <p>Dose Error Reduction Software (DERS) preventing IV medication errors</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">📱</div>
+                        <h3>BCMA Technology</h3>
+                        <p>Barcode verification ensuring the 5 rights of medication administration</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🤖</div>
+                        <h3>Automated Dispensing</h3>
+                        <p>Robotic systems for secure medication storage and dispensing</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🧠</div>
+                        <h3>AI Applications</h3>
+                        <p>Machine learning for predictive analytics and clinical decision support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Smart Pump Technology -->
+        <div class="slide" id="slide-3">
+            <div class="slide-content">
+                <h2>Smart Pump Technology & DERS</h2>
+                <div class="content-split">
+                    <div class="content-left">
+                        <h3>Key Features:</h3>
+                        <ul class="feature-list">
+                            <li>Dose Error Reduction Software (DERS)</li>
+                            <li>Drug library with dosing guidelines</li>
+                            <li>Real-time alerts and warnings</li>
+                            <li>Infusion rate verification</li>
+                            <li>Documentation and reporting</li>
+                        </ul>
+                        <div class="stat-highlight">
+                            <span class="stat-number">80%</span>
+                            <span class="stat-label">Error Reduction</span>
+                        </div>
+                    </div>
+                    <div class="content-right">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1759077666/pplx_project_search_images/1a110b524480126fd7cd893516fd5a04fbedeeaf.png" alt="Smart Pump in Hospital" class="slide-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: BCMA Technology -->
+        <div class="slide" id="slide-4">
+            <div class="slide-content">
+                <h2>Barcode Medication Administration (BCMA)</h2>
+                <div class="bcma-section">
+                    <div class="rights-grid">
+                        <h3>The 5 Rights Verified:</h3>
+                        <div class="rights-list">
+                            <div class="right-item">✓ Right Patient</div>
+                            <div class="right-item">✓ Right Medication</div>
+                            <div class="right-item">✓ Right Dose</div>
+                            <div class="right-item">✓ Right Route</div>
+                            <div class="right-item">✓ Right Time</div>
+                        </div>
+                    </div>
+                    <div class="bcma-stats">
+                        <div class="stat-card">
+                            <div class="stat-value">41%</div>
+                            <div class="stat-desc">Reduction in non-timing errors</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">51%</div>
+                            <div class="stat-desc">Drop in potential ADEs</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">6.3% → 1.2%</div>
+                            <div class="stat-desc">Error rate improvement</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Automated Dispensing Systems -->
+        <div class="slide" id="slide-5">
+            <div class="slide-content">
+                <h2>Automated Dispensing Systems</h2>
+                <div class="dispensing-layout">
+                    <div class="system-features">
+                        <h3>System Capabilities:</h3>
+                        <ul class="capability-list">
+                            <li>🔒 Secure medication storage</li>
+                            <li>📊 Real-time inventory tracking</li>
+                            <li>🕒 24/7 availability</li>
+                            <li>📱 Electronic documentation</li>
+                            <li>⚡ Rapid dispensing</li>
+                            <li>🔍 Audit trail maintenance</li>
+                        </ul>
+                    </div>
+                    <div class="impact-metrics">
+                        <div class="metric-box">
+                            <span class="metric-title">Community Pharmacy</span>
+                            <span class="metric-change">3% → Near 0%</span>
+                            <span class="metric-label">Error Rate</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-title">Hospital Adoption</span>
+                            <span class="metric-change">89.5%</span>
+                            <span class="metric-label">US Hospitals</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: AI Applications -->
+        <div class="slide" id="slide-6">
+            <div class="slide-content">
+                <h2>AI Applications in Medication Administration</h2>
+                <div class="ai-applications">
+                    <div class="ai-category">
+                        <h3>🤖 Machine Learning</h3>
+                        <ul>
+                            <li>Predictive inventory management</li>
+                            <li>Drug interaction detection</li>
+                            <li>Adverse event prediction</li>
+                        </ul>
+                    </div>
+                    <div class="ai-category">
+                        <h3>📊 Clinical Decision Support</h3>
+                        <ul>
+                            <li>Personalized dosing algorithms</li>
+                            <li>Risk stratification</li>
+                            <li>Treatment optimization</li>
+                        </ul>
+                    </div>
+                    <div class="ai-category">
+                        <h3>🔮 Predictive Analytics</h3>
+                        <ul>
+                            <li>Patient outcome forecasting</li>
+                            <li>Medication adherence prediction</li>
+                            <li>Resource allocation optimization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Practical Applications -->
+        <div class="slide" id="slide-7">
+            <div class="slide-content">
+                <h2>Practical Applications in Pharmacy Practice</h2>
+                <div class="applications-grid">
+                    <div class="application-card">
+                        <div class="app-icon">🏥</div>
+                        <h3>ICU Medication Safety</h3>
+                        <p>Critical care units utilizing smart pumps to prevent high-risk medication errors in vulnerable patients</p>
+                    </div>
+                    <div class="application-card">
+                        <div class="app-icon">🚑</div>
+                        <h3>Emergency Department</h3>
+                        <p>Rapid medication verification and administration in time-critical situations</p>
+                    </div>
+                    <div class="application-card">
+                        <div class="app-icon">💊</div>
+                        <h3>Community Pharmacy</h3>
+                        <p>Automated dispensing reducing prescription errors and improving workflow efficiency</p>
+                    </div>
+                    <div class="application-card">
+                        <div class="app-icon">🏠</div>
+                        <h3>Home Healthcare</h3>
+                        <p>Portable smart devices enabling safe medication administration outside hospital settings</p>
+                    </div>
+                    <div class="application-card">
+                        <div class="app-icon">🔬</div>
+                        <h3>Specialty Pharmacy</h3>
+                        <p>Managing complex medication regimens for chronic and rare diseases</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Advantages -->
+        <div class="slide" id="slide-8">
+            <div class="slide-content">
+                <h2>Advantages & Benefits</h2>
+                <div class="advantages-layout">
+                    <div class="chart-container" style="position: relative; height: 300px;">
+                        <canvas id="benefitsChart"></canvas>
+                    </div>
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🛡️</span>
+                            <div>
+                                <h4>Enhanced Patient Safety</h4>
+                                <p>Significant reduction in medication errors and adverse events</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">⚡</span>
+                            <div>
+                                <h4>Improved Efficiency</h4>
+                                <p>Streamlined workflows and reduced manual processes</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">📊</span>
+                            <div>
+                                <h4>Better Documentation</h4>
+                                <p>Automated record-keeping and audit trails</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">💰</span>
+                            <div>
+                                <h4>Cost Reduction</h4>
+                                <p>Decreased liability and improved resource utilization</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Limitations -->
+        <div class="slide" id="slide-9">
+            <div class="slide-content">
+                <h2>Limitations & Challenges</h2>
+                <div class="limitations-grid">
+                    <div class="limitation-category">
+                        <h3>🔧 Technical Challenges</h3>
+                        <ul>
+                            <li>Alert fatigue from excessive notifications</li>
+                            <li>Drug library compliance issues</li>
+                            <li>System update delays</li>
+                            <li>Equipment failures and downtime</li>
+                        </ul>
+                    </div>
+                    <div class="limitation-category">
+                        <h3>👥 Human Factors</h3>
+                        <ul>
+                            <li>Workflow disruption during implementation</li>
+                            <li>Staff training requirements</li>
+                            <li>Resistance to technology adoption</li>
+                            <li>Development of workarounds</li>
+                        </ul>
+                    </div>
+                    <div class="limitation-category">
+                        <h3>💸 Economic Barriers</h3>
+                        <ul>
+                            <li>High implementation costs</li>
+                            <li>Ongoing maintenance expenses</li>
+                            <li>Resource allocation challenges</li>
+                            <li>ROI measurement difficulties</li>
+                        </ul>
+                    </div>
+                    <div class="limitation-category">
+                        <h3>📋 Regulatory Issues</h3>
+                        <ul>
+                            <li>Data privacy concerns</li>
+                            <li>Algorithm bias in AI systems</li>
+                            <li>Validation and approval processes</li>
+                            <li>Liability and accountability questions</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Future Perspectives -->
+        <div class="slide" id="slide-10">
+            <div class="slide-content">
+                <h2>Future Perspectives & Innovations</h2>
+                <div class="future-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">2024-2025</div>
+                        <div class="timeline-content">
+                            <h3>Smart Pump-EHR Integration</h3>
+                            <p>Seamless connectivity between infusion devices and electronic health records</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">2025-2027</div>
+                        <div class="timeline-content">
+                            <h3>AI-Powered Clinical Decision Support</h3>
+                            <p>Advanced algorithms providing real-time medication recommendations</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">2027-2030</div>
+                        <div class="timeline-content">
+                            <h3>Closed-Loop Medication Management</h3>
+                            <p>Fully automated systems from prescription to administration</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">Beyond 2030</div>
+                        <div class="timeline-content">
+                            <h3>Voice-Activated Systems</h3>
+                            <p>Natural language processing for hands-free medication management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 11: Video Demonstrations -->
+        <div class="slide" id="slide-11">
+            <div class="slide-content">
+                <h2>Video Demonstration Recommendations</h2>
+                <div class="video-recommendations">
+                    <div class="video-card">
+                        <h3>🎥 Smart Infusion Pump Demos</h3>
+                        <p>Watch real-world demonstrations of DERS functionality and alert systems in action</p>
+                        <div class="video-links">
+                            <a href="https://youtu.be/etPRUVZAB98" target="_blank" class="video-link">Smart Pump Technology Overview</a>
+                            <a href="https://youtu.be/aIXZkFL6xbw" target="_blank" class="video-link">DERS Implementation Guide</a>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <h3>📱 BCMA Implementation</h3>
+                        <p>Case studies showing barcode scanning systems improving medication safety</p>
+                        <div class="video-links">
+                            <a href="https://youtu.be/VtGqnL_SQaM" target="_blank" class="video-link">BCMA Case Study</a>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <h3>🤖 Automated Pharmacy Tours</h3>
+                        <p>Virtual tours of automated dispensing systems in hospital and community settings</p>
+                        <div class="video-note">
+                            <em>Recommended: Search for "automated pharmacy dispensing system" demonstrations</em>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 12: Discussion Questions -->
+        <div class="slide" id="slide-12">
+            <div class="slide-content">
+                <h2>Discussion Questions</h2>
+                <div class="discussion-section">
+                    <div class="question-card">
+                        <div class="question-number">1</div>
+                        <div class="question-content">
+                            <h3>Implementation Barriers</h3>
+                            <p>What are the main barriers to implementing smart pump technology in resource-limited settings, and how might these be addressed?</p>
+                        </div>
+                    </div>
+                    <div class="question-card">
+                        <div class="question-number">2</div>
+                        <div class="question-content">
+                            <h3>AI and Human Judgment</h3>
+                            <p>How can AI applications in pharmacy be balanced with maintaining human clinical judgment and decision-making?</p>
+                        </div>
+                    </div>
+                    <div class="question-card">
+                        <div class="question-number">3</div>
+                        <div class="question-content">
+                            <h3>Pharmacist Role</h3>
+                            <p>What role should pharmacists play in the development and maintenance of automated medication administration systems?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="discussion-prompt">
+                    <p><strong>Please take a few minutes to discuss these questions with your classmates.</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 13: References -->
+        <div class="slide" id="slide-13">
+            <div class="slide-content">
+                <h2>References</h2>
+                <div class="references-list">
+                    <div class="reference-item">
+                        <h4>Scientific Articles:</h4>
+                        <ul>
+                            <li>PMC Article on Smart Pump Technology. <em>PMC Journal</em>. Retrieved from: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10085524/" target="_blank">https://pmc.ncbi.nlm.nih.gov/articles/PMC10085524/</a></li>
+                            <li>Development of Smart Infusion Pumps: State of the Art. <em>Innovations in Nursing Research</em>. Retrieved from: <a href="https://journals.lww.com/inr/fulltext/2023/05000/development_of_smart_infusion_pumps__state_of_the.7.aspx" target="_blank">LWW Journal</a></li>
+                        </ul>
+                    </div>
+                    <div class="reference-item">
+                        <h4>Video Resources:</h4>
+                        <ul>
+                            <li>Smart Pump Technology Overview: <a href="https://youtu.be/etPRUVZAB98" target="_blank">https://youtu.be/etPRUVZAB98</a></li>
+                            <li>DERS Implementation: <a href="https://youtu.be/aIXZkFL6xbw" target="_blank">https://youtu.be/aIXZkFL6xbw</a></li>
+                            <li>BCMA Case Study: <a href="https://youtu.be/VtGqnL_SQaM" target="_blank">https://youtu.be/VtGqnL_SQaM</a></li>
+                        </ul>
+                    </div>
+                    <div class="reference-item">
+                        <h4>Additional Sources:</h4>
+                        <ul>
+                            <li>Healthcare Technology Research Database</li>
+                            <li>Pharmacy Automation Guidelines</li>
+                            <li>Clinical Decision Support Systems Literature</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="thank-you">
+                    <h3>Thank You for Your Attention!</h3>
+                    <p>Questions and Comments Welcome</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
